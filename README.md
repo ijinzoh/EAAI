@@ -102,7 +102,7 @@ flowchart TD
 Python 3.11과 Node.js 24, npm을 사용합니다. 아래 명령은 macOS·Linux 기준이며 API 키 없이 예시 데이터로 실행할 수 있습니다.
 
 ```bash
-git clone https://github.com/zohijin-k/EAAI.git
+git clone https://github.com/ijinzoh/EAAI.git
 cd EAAI
 python3.11 -m venv .venv
 source .venv/bin/activate
